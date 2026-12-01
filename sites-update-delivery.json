@@ -2,9 +2,10 @@
   "schema": 1,
   "entries": {
     "saverift-public-update-log": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1577185720089710643"
     }
   }
 }
