@@ -60,6 +60,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1577190685973545023"
+    },
+    "rifts-20261120-gta-vi-connector": {
+      "state": "pending",
+      "product": "rifts",
+      "channelId": "1577181787933638697"
     }
   }
 }
