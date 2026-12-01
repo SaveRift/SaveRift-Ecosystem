@@ -104,9 +104,10 @@
       "messageId": "1577190745696108607"
     },
     "vice-20261128-convert-in-vice": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1577190755351662666"
     }
   }
 }
