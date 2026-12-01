@@ -96,6 +96,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1577190737521672324"
+    },
+    "vice-20261127-vice-exchange-preview": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
