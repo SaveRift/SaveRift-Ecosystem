@@ -12,6 +12,11 @@
       "product": "mobile",
       "channelId": "1577181777024393268",
       "messageId": "1577190610220228609"
+    },
+    "saverift-20261031-workbench-beta": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
