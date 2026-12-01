@@ -62,9 +62,10 @@
       "messageId": "1577190685973545023"
     },
     "rifts-20261120-gta-vi-connector": {
-      "state": "pending",
+      "state": "posted",
       "product": "rifts",
-      "channelId": "1577181787933638697"
+      "channelId": "1577181787933638697",
+      "messageId": "1577190694731391080"
     }
   }
 }
