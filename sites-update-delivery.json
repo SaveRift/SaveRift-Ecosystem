@@ -1,4 +1,10 @@
 {
   "schema": 1,
-  "entries": {}
+  "entries": {
+    "saverift-public-update-log": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
+    }
+  }
 }
