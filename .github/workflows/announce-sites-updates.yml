@@ -1,0 +1,42 @@
+name: Relay public Sites updates to Discord
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Validate destinations, or deliver new public updates
+        type: choice
+        options: [check, deliver]
+        default: check
+
+permissions: {}
+
+concurrency:
+  group: saverift-sites-update-delivery
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    if: github.repository == 'SaveRift/SaveRift-Ecosystem' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Relay public update entries
+        env:
+          RELAY_MODE: ${{ github.event_name == 'schedule' && 'deliver' || inputs.mode }}
+          GITHUB_TOKEN: ${{ github.token }}
+          DISCORD_ANNOUNCEMENTS_WEBHOOK: ${{ secrets.DISCORD_ANNOUNCEMENTS_WEBHOOK }}
+          DISCORD_MOBILE_UPDATES_WEBHOOK: ${{ secrets.DISCORD_MOBILE_UPDATES_WEBHOOK }}
+          DISCORD_RIFTS_UPDATES_WEBHOOK: ${{ secrets.DISCORD_RIFTS_UPDATES_WEBHOOK }}
+          DISCORD_VICE_UPDATES_WEBHOOK: ${{ secrets.DISCORD_VICE_UPDATES_WEBHOOK }}
+        run: node scripts/sites-updates/relay.mjs "$RELAY_MODE"
