@@ -1,0 +1,92 @@
+name: Announce SaveRift releases on Discord
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      smoke_test:
+        description: Send a silent test to the configured Discord channel
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: discord-release-${{ github.event.release.id || github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  announce:
+    if: github.repository == 'SaveRift/SaveRift-Ecosystem' && (github.event_name == 'release' || inputs.smoke_test)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      DISCORD_ANNOUNCEMENTS_WEBHOOK: ${{ secrets.DISCORD_ANNOUNCEMENTS_WEBHOOK }}
+    steps:
+      - name: Post to Discord
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile } from 'node:fs/promises';
+          import { setTimeout as delay } from 'node:timers/promises';
+
+          function parseUrl(value) {
+            return URL.canParse(value) ? new URL(value) : null;
+          }
+
+          const webhook = parseUrl(process.env.DISCORD_ANNOUNCEMENTS_WEBHOOK);
+          if (webhook?.origin !== 'https://discord.com' || webhook.username || webhook.password ||
+              webhook.search || webhook.hash || !/^\/api\/webhooks\/\d+\/[\w-]+$/.test(webhook.pathname)) {
+            throw new Error('Set DISCORD_ANNOUNCEMENTS_WEBHOOK to the Discord channel webhook URL.');
+          }
+          webhook.searchParams.set('wait', 'true');
+
+          const payload = { allowed_mentions: { parse: [] }, flags: 4096 };
+          if (process.env.GITHUB_EVENT_NAME === 'workflow_dispatch') {
+            payload.content = 'SaveRift announcement automation test. This message confirms Discord delivery.';
+          } else {
+            const { action, release } = JSON.parse(await readFile(process.env.GITHUB_EVENT_PATH, 'utf8'));
+            const link = parseUrl(release?.html_url);
+            if (action !== 'published' || release?.draft || !release?.published_at ||
+                link?.origin !== 'https://github.com' || link.username || link.password ||
+                !link.pathname.toLowerCase().startsWith('/saverift/saverift-ecosystem/releases/tag/')) {
+              throw new Error('Expected a published SaveRift Ecosystem release.');
+            }
+            const shorten = (value, limit) => {
+              const characters = Array.from(value);
+              return characters.length <= limit ? value : `${characters.slice(0, limit - 1).join('').trimEnd()}…`;
+            };
+            const label = release.prerelease ? 'Beta / Preview' : 'Release';
+            payload.embeds = [{
+              title: shorten(`${label} • ${release.name?.trim() || release.tag_name}`, 200),
+              description: shorten(release.body?.trim() || 'Open the release for details.', 1200),
+              url: link.href,
+              color: release.prerelease ? 0xa978f0 : 0x5278ee,
+            }];
+          }
+
+          for (let attempt = 0; attempt < 3; attempt++) {
+            let response;
+            try {
+              response = await fetch(webhook, {
+                method: 'POST', headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload), redirect: 'error', signal: AbortSignal.timeout(12_000),
+              });
+            } catch {
+              throw new Error('Discord delivery is uncertain. Look for the message before rerunning.');
+            }
+            if (response.ok) {
+              console.log('Discord confirmed delivery.');
+              break;
+            }
+            if (response.status !== 429 || attempt === 2) {
+              throw new Error(`Discord returned HTTP ${response.status}. Check the channel before rerunning.`);
+            }
+            const body = await response.json().catch(() => ({}));
+            const seconds = Number(body.retry_after ?? response.headers.get('Retry-After') ?? 1);
+            if (!Number.isFinite(seconds) || seconds < 0 || seconds > 30) {
+              throw new Error('Discord requested a longer retry window. Rerun after it clears.');
+            }
+            await delay(Math.max(1000, Math.ceil(seconds * 1000)));
+          }
+          NODE
