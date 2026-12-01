@@ -110,9 +110,10 @@
       "messageId": "1577190755351662666"
     },
     "vice-20261201-complete-mascot-outfit": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1577474061586403501"
     }
   }
 }
