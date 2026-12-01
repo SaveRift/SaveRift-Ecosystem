@@ -68,9 +68,10 @@
       "messageId": "1577190694731391080"
     },
     "vice-20261121-save-library": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1577190703161671794"
     }
   }
 }
