@@ -126,6 +126,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1577802065634263234"
+    },
+    "vice-20261201-xbox-send-recovery": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
