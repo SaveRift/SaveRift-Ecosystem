@@ -120,6 +120,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1577474069157384245"
+    },
+    "saverift-20261201-playstation-feedback": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
