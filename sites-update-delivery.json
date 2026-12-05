@@ -138,6 +138,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1578157272150839370"
+    },
+    "saverift-20261204-transfer-guidance": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
