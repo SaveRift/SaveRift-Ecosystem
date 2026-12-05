@@ -140,9 +140,10 @@
       "messageId": "1578157272150839370"
     },
     "saverift-20261204-transfer-guidance": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1578593424699818117"
     }
   }
 }
