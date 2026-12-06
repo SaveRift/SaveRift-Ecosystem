@@ -170,9 +170,10 @@
       "messageId": "1578943425913430128"
     },
     "saverift-20261206-ps5-cloud-downloads": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1579200496810328266"
     }
   }
 }
