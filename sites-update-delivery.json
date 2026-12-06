@@ -168,6 +168,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1578943425913430128"
+    },
+    "saverift-20261206-ps5-cloud-downloads": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
