@@ -164,9 +164,10 @@
       "messageId": "1578943404208038011"
     },
     "vice-20261205-xbox-send-status": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1578943425913430128"
     }
   }
 }
