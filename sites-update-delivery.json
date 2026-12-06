@@ -156,6 +156,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1578943392581165060"
+    },
+    "saverift-20261205-ps5-cloud-fallback": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
