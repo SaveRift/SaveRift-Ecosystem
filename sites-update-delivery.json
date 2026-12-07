@@ -182,9 +182,10 @@
       "messageId": "1579423014720643224"
     },
     "vice-20261207-xbox-save-recovery": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1579423028117504062"
     }
   }
 }
