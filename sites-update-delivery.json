@@ -176,9 +176,10 @@
       "messageId": "1579200496810328266"
     },
     "saverift-20261207-gta-vi-upgrade-safety": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1579423014720643224"
     }
   }
 }
