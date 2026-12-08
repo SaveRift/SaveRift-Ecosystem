@@ -188,9 +188,10 @@
       "messageId": "1579423028117504062"
     },
     "vice-20261208-xbox-send-preparation-status": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1579964763340017859"
     }
   }
 }
