@@ -186,6 +186,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1579423028117504062"
+    },
+    "vice-20261208-xbox-send-preparation-status": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
