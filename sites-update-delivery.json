@@ -200,9 +200,10 @@
       "messageId": "1584222272887988276"
     },
     "vice-20261220-linked-console-reconnect": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1584222287840673993"
     }
   }
 }
