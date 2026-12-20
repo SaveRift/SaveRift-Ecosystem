@@ -218,9 +218,10 @@
       "messageId": "1584343055698370634"
     },
     "vice-20261220-ps5-import-recovery": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1584343066809077902"
     }
   }
 }
