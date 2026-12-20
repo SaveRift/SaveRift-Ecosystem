@@ -204,6 +204,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1584222287840673993"
+    },
+    "saverift-20261220-ps5-conversion-queues": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
