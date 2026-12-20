@@ -216,6 +216,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1584343055698370634"
+    },
+    "vice-20261220-ps5-import-recovery": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
