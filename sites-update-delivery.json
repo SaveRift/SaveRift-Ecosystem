@@ -210,6 +210,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1584343043262128271"
+    },
+    "saverift-20261220-ps5-queue-refresh": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
