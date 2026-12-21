@@ -234,6 +234,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1584394443560063038"
+    },
+    "vice-20261220-ps5-previous-saves": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
