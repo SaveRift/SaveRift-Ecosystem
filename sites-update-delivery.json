@@ -230,9 +230,10 @@
       "messageId": "1584394432562598001"
     },
     "vice-20261220-ps5-open-progress": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1584394443560063038"
     }
   }
 }
