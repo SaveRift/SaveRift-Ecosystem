@@ -252,6 +252,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1584394476791660587"
+    },
+    "vice-20261221-account-deletion-request": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
