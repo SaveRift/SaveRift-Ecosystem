@@ -248,9 +248,10 @@
       "messageId": "1584394464301031539"
     },
     "vice-20261220-ps5-transfer-refresh": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1584394476791660587"
     }
   }
 }
