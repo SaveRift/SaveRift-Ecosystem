@@ -260,9 +260,10 @@
       "messageId": "1584655013492297739"
     },
     "vice-20261221-xenorift": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1584859666880405555"
     }
   }
 }
