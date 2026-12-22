@@ -272,9 +272,10 @@
       "messageId": "1584859680243716138"
     },
     "saverift-20261222-playstation-signin-handoff": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1585056316966305914"
     }
   }
 }
