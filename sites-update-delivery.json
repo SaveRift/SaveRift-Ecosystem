@@ -270,6 +270,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1584859680243716138"
+    },
+    "saverift-20261222-playstation-signin-handoff": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
