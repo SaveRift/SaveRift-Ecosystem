@@ -284,9 +284,10 @@
       "messageId": "1585056328852836373"
     },
     "vice-20261222-android-xbox-import": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1585123089933541417"
     }
   }
 }
