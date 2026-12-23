@@ -290,9 +290,10 @@
       "messageId": "1585123089933541417"
     },
     "vice-20261223-android-xbox-links": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1585223471649132555"
     }
   }
 }
