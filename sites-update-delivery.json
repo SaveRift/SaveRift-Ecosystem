@@ -282,6 +282,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1585056328852836373"
+    },
+    "vice-20261222-android-xbox-import": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
