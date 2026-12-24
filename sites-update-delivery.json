@@ -294,6 +294,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1585223471649132555"
+    },
+    "saverift-20261224-playstation-test-authorization": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
