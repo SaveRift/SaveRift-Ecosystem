@@ -296,9 +296,10 @@
       "messageId": "1585223471649132555"
     },
     "saverift-20261224-playstation-test-authorization": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1585773673774579873"
     }
   }
 }
