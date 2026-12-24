@@ -300,6 +300,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1585773673774579873"
+    },
+    "vice-wardrobe-garage-pocket-controls": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
