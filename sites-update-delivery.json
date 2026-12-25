@@ -314,9 +314,10 @@
       "messageId": "1585947521069490257"
     },
     "saverift-20261225-playstation-worker-approval": {
-      "state": "pending",
+      "state": "posted",
       "product": "saverift",
-      "channelId": "1577164341810045013"
+      "channelId": "1577164341810045013",
+      "messageId": "1585947532813541508"
     }
   }
 }
