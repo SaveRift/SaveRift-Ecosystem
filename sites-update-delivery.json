@@ -306,6 +306,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1585773686793965690"
+    },
+    "vice-texture-experiments-20261225": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
