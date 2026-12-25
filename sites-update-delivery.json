@@ -330,6 +330,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1585947554695086262"
+    },
+    "vice-texture-send-review-20261225": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
