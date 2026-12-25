@@ -344,9 +344,10 @@
       "messageId": "1585947576136630333"
     },
     "vice-xbox-full-backup-send-20261225": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1585947586987294818"
     }
   }
 }
