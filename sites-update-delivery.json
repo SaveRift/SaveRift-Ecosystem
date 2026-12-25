@@ -326,9 +326,10 @@
       "messageId": "1585947543248830567"
     },
     "vice-texture-batches-20261225": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1585947554695086262"
     }
   }
 }
