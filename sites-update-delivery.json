@@ -360,6 +360,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1586304172037247090"
+    },
+    "vice-saved-tanks-20261226": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
