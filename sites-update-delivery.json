@@ -372,6 +372,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1587030646042136677"
+    },
+    "vice-xeno-approval-20261228": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
