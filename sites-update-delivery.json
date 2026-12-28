@@ -366,6 +366,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1586469986707177534"
+    },
+    "saverift-20261228-ps5-direct-preview": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
