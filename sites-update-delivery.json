@@ -374,9 +374,10 @@
       "messageId": "1587030646042136677"
     },
     "vice-xeno-approval-20261228": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1587030660466352152"
     }
   }
 }
