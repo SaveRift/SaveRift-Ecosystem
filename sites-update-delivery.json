@@ -386,9 +386,10 @@
       "messageId": "1587030672453668986"
     },
     "vice-20261228-switchboard-compact-beta": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1587304693053259827"
     }
   }
 }
