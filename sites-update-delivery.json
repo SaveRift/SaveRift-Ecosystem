@@ -408,6 +408,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1587304729644376075"
+    },
+    "vice-20261229-ps5-direct-experimental": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
