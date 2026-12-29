@@ -402,6 +402,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1587304718785445950"
+    },
+    "vice-switchboard-preferences-20261228": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
