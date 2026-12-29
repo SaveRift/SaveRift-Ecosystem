@@ -396,6 +396,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1587304708110811239"
+    },
+    "vice-switchboard-account-sync-20261228": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
