@@ -390,6 +390,11 @@
       "product": "vice",
       "channelId": "1577181806900420650",
       "messageId": "1587304693053259827"
+    },
+    "vice-20261228-switchboard-device-link-preview": {
+      "state": "pending",
+      "product": "vice",
+      "channelId": "1577181806900420650"
     }
   }
 }
