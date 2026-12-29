@@ -410,9 +410,10 @@
       "messageId": "1587304729644376075"
     },
     "vice-20261229-ps5-direct-experimental": {
-      "state": "pending",
+      "state": "posted",
       "product": "vice",
-      "channelId": "1577181806900420650"
+      "channelId": "1577181806900420650",
+      "messageId": "1587429084882010205"
     }
   }
 }
