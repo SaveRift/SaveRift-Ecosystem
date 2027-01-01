@@ -420,6 +420,11 @@
       "product": "saverift",
       "channelId": "1577164341810045013",
       "messageId": "1588153107395776593"
+    },
+    "saverift-20270101-playstation-account-cue": {
+      "state": "pending",
+      "product": "saverift",
+      "channelId": "1577164341810045013"
     }
   }
 }
